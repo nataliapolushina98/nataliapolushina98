@@ -101,8 +101,7 @@ GitHub: `[ссылка на GitHub]`
 
 **Материалы:**
 
-- [Postman-коллекция](./api-testing/postman-collection.json)
-- [Чек-лист API](./api-testing/api-checklist.md)
+- [Чек-лист API]([./api-testing/api-checklist.md](https://github.com/nataliapolushina98/nataliapolushina98/blob/main/my-folder/%D0%9F%D1%80%D0%BE%D0%B2%D0%B5%D1%80%D0%BA%D0%B0%20%D0%B7%D0%B0%D0%BF%D1%80%D0%BE%D1%81%D0%BE%D0%B2%20%D0%B2%20postman.pdf))
 - [Тест-кейсы API](./api-testing/api-test-cases.md)
 - [Примеры баг-репортов по API](./api-testing/api-bug-reports.md)
 
