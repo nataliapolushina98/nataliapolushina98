@@ -8,8 +8,8 @@ QA-инженер с опытом ручного тестирования веб
 **Йошкар-Ола, Россия**  
 Email: `nataliapolushina98@mail.ru`  
 Telegram: `@avenathalie`  
-GitHub: `[ссылка на GitHub]`  
-Резюме: `[ссылка на резюме]`
+[GitHub](https://github.com/nataliapolushina98)
+[Резюме](https://yoshkar-ola.hh.ru/resume/23646200ff115a118b0039ed1f36654e5a7863)
 
 ---
 
